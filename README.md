@@ -11,6 +11,7 @@ Micro-entreprise basée au Lamentin, en Guadeloupe.
 ## Démo de nos compétences
 
 - [Kit de prompts IA pour débutants](https://github.com/coraliecorp/kit-prompts-ia-debutants) : 8 prompts prêts à copier pour les petites entreprises
+- [Assistant FAQ boutique](https://github.com/coraliecorp/assistant-faq-boutique) : démo d'un petit agent IA qui répond aux questions des clients d'une boutique en ligne
 
 ## Contact
 

@@ -1,16 +1,21 @@
-## Hi there 👋
+# CORALIE CORP. 🌿 Guadeloupe
 
-<!--
-**coraliecorp/coraliecorp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Micro-entreprise basée au Lamentin, en Guadeloupe.
 
-Here are some ideas to get you started:
+## Ce que je propose
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Ateliers d'initiation à l'IA, sans jargon, pour les particuliers, les artisans et les petites entreprises
+- Traduction français / anglais / créole antillais
+- Accompagnement des boutiques en ligne : fiches produits, réseaux sociaux, ventes
+
+## Démo de nos compétences
+
+- [Kit de prompts IA pour débutants](https://github.com/coraliecorp/kit-prompts-ia-debutants) : 8 prompts prêts à copier pour les petites entreprises
+
+## Contact
+
+contact@coraliecorporation.com
+
+---
+
+*AI workshops, translation (FR/EN/Antillean Creole) and online shop support, from Guadeloupe.*
